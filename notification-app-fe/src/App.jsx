@@ -1,3 +1,5 @@
+import { NotificationsPage } from "./pages/NotificationsPage.jsx";
+
 export default function App() {
-  return "Notifications App";
+  return <NotificationsPage />;
 }
